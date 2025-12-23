@@ -1,0 +1,110 @@
+.todoContainer{
+    width: 600px;
+    height: auto;
+    border-radius: 20px;
+    background: rgba(213, 255, 220, 0.452);
+    margin: auto;
+    /* box-shadow: 10px BLACK; */
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 0px,44px;
+    padding-bottom: 30px;
+    margin-bottom: 100px;
+}
+.todoHeader{
+    font-size: 40px;
+    font-weight: 600;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: rgb(4, 141, 4);
+}
+.taskInput{
+    display: flex;
+    width: 500px;
+    height: 50px; 
+    
+    padding: 5px;
+    align-items: center;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.taskInput:focus{
+    border-color: #2e8b57;
+    outline: none;
+    box-shadow: 0 0 3px rgba(46, 139, 87, 0.4);
+}
+input{
+    border: none;
+    border-radius: 30px;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.315);
+    font-size: 18px;
+    color: black;
+    background:rgba(14, 224, 14, 0.39); 
+    outline: none;
+}
+input::placeholder{
+    font-size: 16px;
+    color: black;
+    padding-left: 10px;
+}
+input:hover{
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+.dateInput{
+    margin-left: 20px;
+    padding: 10px;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: none;
+    border-radius: 30px;
+    /* border-bottom: 2px solid rgba(0, 0, 0, 0.315); */
+    background: rgba(14, 224, 14, 0.39); 
+    outline: none;
+}
+.extraInputs{
+    display: flex;
+    flex-direction: in-line;
+    align-items: center;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+ 
+.addBtn{
+    border: none;
+    border-radius: 30px;
+    background:#27ae60;
+    color: white;
+    width: 400px;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 15px;
+    transition: background-color 0.2s;
+
+}
+.addBtn:hover{
+    background: darkgreen;
+}
+select{
+    font-size: 18px;
+    margin-right: 10px;
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+    background: rgba(14, 224, 14, 0.39);
+    outline: none;
+    
+}
+select:hover{
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+select option{
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+.categoryList{
+    font-size: 18px;
+    margin-right: 10px;
+}
+

@@ -1,0 +1,50 @@
+.landingPage{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+    background-color: #f0f4f8;
+    padding: 20px;
+}
+
+.landingPage h1{
+    font-size: 60px;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+.landingPage p{
+    font-size: 25px;
+    color: #34495e;
+    margin-bottom: 40px;
+    max-width: 600px;
+}
+.button{
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 30px;
+    font-size: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 50px;
+}   
+.footer{
+    /* margin-top: auto; */
+    padding: 20px 0;
+    border-top: 1px solid #ccc;
+    width: 100%;
+    text-align: center;
+    background-color: #f0f4f8;
+    display: flex;
+    flex-direction: in-line;
+    justify-content: space-around;
+}
+.socialLinks a{
+    margin: 0 10px;
+    color: #27ae60;
+    text-decoration: none;
+    font-size: 18px;
+}
